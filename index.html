@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Animated Christmas Wish</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background: #0b1022;
+            font-family: system-ui, sans-serif;
+            color: white;
+        }
+
+        canvas {
+            display: block;
+        }
+
+        h1 {
+            position: fixed;
+            top: 20px;
+            width: 100%;
+            text-align: center;
+            font-size: clamp(20px, 5vw, 40px);
+            z-index: 2;
+        }
+
+        h1 b {
+            color: #e3202c;
+        }
+
+        #wish {
+            position: fixed;
+            bottom: 85px;
+            width: 100%;
+            text-align: center;
+            font: italic 700 clamp(28px, 8vw, 64px) Georgia, serif;
+            color: #ffe6a6;
+            text-shadow: 0 0 18px #ffb52e;
+            opacity: 0;
+            transition: opacity 1.5s;
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        button {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 12px 25px;
+            border: 1px solid #ffffff55;
+            border-radius: 99px;
+            background: #0008;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+            z-index: 3;
+        }
+
+        button:hover {
+            background: #e3202c;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Hope <b>&amp; Happiness</b></h1>
+<div id="wish">May Your Days Be Filled With Hope & Happiness ✨</div>
+    <button id="snd">🔔 Play music</button>
+
+    <!-- Three.js Library -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+
+    <!-- Main JavaScript -->
+    <script src="./script.js"></script>
+
+</body>
+</html>
